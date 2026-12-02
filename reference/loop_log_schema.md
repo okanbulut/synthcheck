@@ -39,7 +39,7 @@ loop_log_schema("edits")
 #>  1 edits run_id        character Name of the run.                               
 #>  2 edits round         integer   Round whose checks prompted the edit; it takes…
 #>  3 edits item          character Item edited (the new name for an added item).  
-#>  4 edits action        character reword, rekey, drop, add or keep.              
+#>  4 edits action        character reword, rekey, drop, add, replace (the item le…
 #>  5 edits old_statement character Wording before the edit.                       
 #>  6 edits new_statement character Wording after the edit.                        
 #>  7 edits old_reverse   logical   Key before the edit.                           

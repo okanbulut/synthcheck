@@ -37,6 +37,7 @@ revision_loop(
   reviser = loop_reviser_drop(),
   criterion = construct$criterion %||% loop_criterion(),
   max_rounds = 10,
+  max_failed = 0.5,
   output = NULL,
   run_id = NULL,
   seed = 1,
@@ -113,6 +114,13 @@ revision_loop(
 
   the largest number of rounds.
 
+- max_failed:
+
+  the largest share of respondent calls that may fail in a round. When
+  more fail (for example because the provider's credits ran out), the
+  loop stops with status `"error"` instead of revising items on empty
+  answers.
+
 - output:
 
   optional folder: The log tables are written there after every round,
@@ -187,9 +195,9 @@ reads one run or a folder of runs back.
   scale-level values, and both are `NA` for values over all items).
 
 - `reviser(items, flags, context)` returns a list with `edits` (a data
-  frame with `item`, `action` (`"reword"`, `"rekey"`, `"drop"`, `"add"`
-  or `"keep"`), `statement`, `reverse`, `scale`, `rationale` and
-  `cites`, the checks the edit responds to, separated by commas) and
+  frame with `item`, `action` (`"reword"`, `"rekey"`, `"drop"`, `"add"`,
+  `"replace"` or `"keep"`), `statement`, `reverse`, `scale`, `rationale`
+  and `cites`, the checks the edit responds to, separated by commas) and
   optionally `reasoning` (one note for the whole round). The loop
   applies the edits, so the log always matches the items.
 

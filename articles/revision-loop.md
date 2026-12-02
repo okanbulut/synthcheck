@@ -105,8 +105,8 @@ loop_criterion()
 #>         return(NULL)
 #>     do.call(rbind, rows)
 #> }
-#> <bytecode: 0x61ffacaa9428>
-#> <environment: 0x61ffaca9f6c8>
+#> <bytecode: 0x58c67f6036c8>
+#> <environment: 0x58c67f5fab28>
 #> attr(,"label")
 #> [1] "no failing items; alpha >= 0.8; own_scale >= 0.9; careless_share <= 0.05; at least 3 items per scale"
 ```
@@ -241,7 +241,7 @@ loop_log_schema("edits")[, c("column", "description")]
 #>  1 run_id        Name of the run.                                               
 #>  2 round         Round whose checks prompted the edit; it takes effect in the n…
 #>  3 item          Item edited (the new name for an added item).                  
-#>  4 action        reword, rekey, drop, add or keep.                              
+#>  4 action        reword, rekey, drop, add, replace (the item leaves and a new o…
 #>  5 old_statement Wording before the edit.                                       
 #>  6 new_statement Wording after the edit.                                        
 #>  7 old_reverse   Key before the edit.                                           
@@ -318,13 +318,14 @@ to compare cells:
 ``` r
 
 loop_outcomes(run)
-#> # A tibble: 1 × 18
+#> # A tibble: 1 × 19
 #>   run_id      status rounds rounds_to_polish items_start items_end failing_start
 #>   <chr>       <chr>   <int>            <int>       <int>     <int>         <int>
 #> 1 Honesty_Hu… stall…      2               NA          20         6            20
-#> # ℹ 11 more variables: failing_end <int>, edits <int>, reworded <int>,
-#> #   rekeyed <int>, dropped <int>, added <int>, cites_flagged <dbl>,
-#> #   resolved <dbl>, relapsed <dbl>, similarity <dbl>, cost <dbl>
+#> # ℹ 12 more variables: failing_end <int>, edits <int>, reworded <int>,
+#> #   rekeyed <int>, dropped <int>, added <int>, replaced <int>,
+#> #   cites_flagged <dbl>, resolved <dbl>, relapsed <dbl>, similarity <dbl>,
+#> #   cost <dbl>
 ```
 
 Finally, give the final items of a few runs to a small sample of people

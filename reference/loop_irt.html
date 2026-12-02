@@ -78,7 +78,9 @@ a Rasch model for ordered categories with every slope fixed at 1;
 <span>  thresholds <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span><span class="op">)</span>,</span>
 <span>  itemfit <span class="op">=</span> <span class="cn">TRUE</span>,</span>
 <span>  q3 <span class="op">=</span> <span class="cn">TRUE</span>,</span>
-<span>  overfit <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"fail"</span>, <span class="st">"warn"</span><span class="op">)</span></span>
+<span>  overfit <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"fail"</span>, <span class="st">"warn"</span><span class="op">)</span>,</span>
+<span>  underfit <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"fail"</span>, <span class="st">"warn"</span><span class="op">)</span>,</span>
+<span>  severity <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="op">)</span></span></code></pre></div>
     </div>
 
@@ -108,6 +110,16 @@ models often answer almost deterministically for a given persona,
 which rewording cannot change, so <code>"warn"</code> lets the stopping rule rest
 on the other checks.</p></dd>
 
+
+<dt id="arg-underfit">underfit<a class="anchor" aria-label="anchor" href="#arg-underfit"></a></dt>
+<dd><p>severity of a mean square above the range (answers
+noisier than the model expects): <code>"fail"</code> or <code>"warn"</code>.</p></dd>
+
+
+<dt id="arg-severity">severity<a class="anchor" aria-label="anchor" href="#arg-severity"></a></dt>
+<dd><p>a named list that changes the severity of checks, for
+example <code>list(local_dependence = "fail")</code>.</p></dd>
+
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
@@ -121,10 +133,12 @@ outside <code>thresholds$msq</code> (0.6 to 1.4 by default, the range Wright and
 Linacre (1994) give for rating scales). Below the range, answers are
 more predictable than the model expects (often a sign of redundant
 items or tidy synthetic respondents); above it, they are noisy. With
-<code>overfit = "warn"</code>, an item that is only too predictable is a warning,
-and only noisy items fail.</p></li>
+<code>overfit = "warn"</code>, an item that is only too predictable is a warning;
+with <code>underfit = "warn"</code>, so is a noisy item. Both make infit and
+outfit warnings only.</p></li>
 <li><p><code>misfit</code> (fail): The S-X2 item fit test (Orlando &amp; Thissen, 2000) has
-a p value below <code>thresholds$misfit_p</code>.</p></li>
+a p value below <code>thresholds$misfit_p</code>. <code>thresholds = list(misfit_p = 0)</code>
+turns this flag off (<code>sx2_p</code> is still reported).</p></li>
 <li><p><code>disordered</code> (warn): The item's thresholds (the points where one
 category becomes more likely than the one below) are not in increasing
 order, so some categories are never the most likely answer.</p></li>

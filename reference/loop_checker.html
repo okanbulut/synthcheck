@@ -73,7 +73,8 @@ data unusable.</p>
 <span>  n_pa <span class="op">=</span> <span class="fl">20</span>,</span>
 <span>  straightline_sd <span class="op">=</span> <span class="fl">0.5</span>,</span>
 <span>  inconsistency <span class="op">=</span> <span class="fl">0.5</span>,</span>
-<span>  max_careless <span class="op">=</span> <span class="fl">0.05</span></span>
+<span>  max_careless <span class="op">=</span> <span class="fl">0.05</span>,</span>
+<span>  severity <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="op">)</span></span></code></pre></div>
     </div>
 
@@ -99,6 +100,12 @@ evaluator.</p></dd>
 <dt id="arg-straightline-sd-inconsistency-max-careless">straightline_sd, inconsistency, max_careless<a class="anchor" aria-label="anchor" href="#arg-straightline-sd-inconsistency-max-careless"></a></dt>
 <dd><p>the respondent
 screening rules (see above).</p></dd>
+
+
+<dt id="arg-severity">severity<a class="anchor" aria-label="anchor" href="#arg-severity"></a></dt>
+<dd><p>a named list that changes the severity of checks, for
+example <code>list(redundant = "fail")</code> so that near-duplicate items block
+the stopping rule.</p></dd>
 
 </dl></div>
     <div class="section level2">

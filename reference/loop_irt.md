@@ -17,7 +17,9 @@ loop_irt(
   thresholds = list(),
   itemfit = TRUE,
   q3 = TRUE,
-  overfit = c("fail", "warn")
+  overfit = c("fail", "warn"),
+  underfit = c("fail", "warn"),
+  severity = list()
 )
 ```
 
@@ -46,6 +48,16 @@ loop_irt(
   cannot change, so `"warn"` lets the stopping rule rest on the other
   checks.
 
+- underfit:
+
+  severity of a mean square above the range (answers noisier than the
+  model expects): `"fail"` or `"warn"`.
+
+- severity:
+
+  a named list that changes the severity of checks, for example
+  `list(local_dependence = "fail")`.
+
 ## Value
 
 A function for the `evaluator` argument of
@@ -58,11 +70,14 @@ A function for the `evaluator` argument of
   Linacre (1994) give for rating scales). Below the range, answers are
   more predictable than the model expects (often a sign of redundant
   items or tidy synthetic respondents); above it, they are noisy. With
-  `overfit = "warn"`, an item that is only too predictable is a warning,
-  and only noisy items fail.
+  `overfit = "warn"`, an item that is only too predictable is a warning;
+  with `underfit = "warn"`, so is a noisy item. Both make infit and
+  outfit warnings only.
 
 - `misfit` (fail): The S-X2 item fit test (Orlando & Thissen, 2000) has
   a p value below `thresholds$misfit_p`.
+  `thresholds = list(misfit_p = 0)` turns this flag off (`sx2_p` is
+  still reported).
 
 - `disordered` (warn): The item's thresholds (the points where one
   category becomes more likely than the one below) are not in increasing

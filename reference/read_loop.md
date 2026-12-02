@@ -46,12 +46,13 @@ runs$runs[, c("run_id", "status", "rounds")]
 #> 1 Honesty_Humility-seed1 max_rounds      2
 #> 2 Honesty_Humility-seed2 max_rounds      2
 loop_outcomes(runs)
-#> # A tibble: 2 × 18
+#> # A tibble: 2 × 19
 #>   run_id      status rounds rounds_to_polish items_start items_end failing_start
 #>   <chr>       <chr>   <int>            <int>       <int>     <int>         <int>
 #> 1 Honesty_Hu… max_r…      2               NA          20         6            18
 #> 2 Honesty_Hu… max_r…      2               NA          20         6            20
-#> # ℹ 11 more variables: failing_end <int>, edits <int>, reworded <int>,
-#> #   rekeyed <int>, dropped <int>, added <int>, cites_flagged <dbl>,
-#> #   resolved <dbl>, relapsed <dbl>, similarity <dbl>, cost <dbl>
+#> # ℹ 12 more variables: failing_end <int>, edits <int>, reworded <int>,
+#> #   rekeyed <int>, dropped <int>, added <int>, replaced <int>,
+#> #   cites_flagged <dbl>, resolved <dbl>, relapsed <dbl>, similarity <dbl>,
+#> #   cost <dbl>
 ```

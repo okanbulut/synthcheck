@@ -130,8 +130,8 @@ loop_criterion()
 #>         return(NULL)
 #>     do.call(rbind, rows)
 #> }
-#> <bytecode: 0x64eeefb623f0>
-#> <environment: 0x64eee388af48>
+#> <bytecode: 0x6350f2835338>
+#> <environment: 0x6350e7bf7eb0>
 #> attr(,"label")
 #> [1] "no failing items; alpha >= 0.8; own_scale >= 0.9; careless_share <= 0.05; at least 3 items per scale"
 loop_criterion(min = list(alpha = 0.7), factors = TRUE)
@@ -182,8 +182,8 @@ loop_criterion(min = list(alpha = 0.7), factors = TRUE)
 #>         return(NULL)
 #>     do.call(rbind, rows)
 #> }
-#> <bytecode: 0x64eeefb623f0>
-#> <environment: 0x64eee3822aa0>
+#> <bytecode: 0x6350f2835338>
+#> <environment: 0x6350e7a912f8>
 #> attr(,"label")
 #> [1] "no failing items; alpha >= 0.7; careless_share <= 0.05; at least 3 items per scale; dimensions match scales"
 # one scale: Every domain kept, at least 10 items, one dimension
@@ -235,8 +235,8 @@ loop_criterion(min_items = 1, min_total = 10, factors = TRUE)
 #>         return(NULL)
 #>     do.call(rbind, rows)
 #> }
-#> <bytecode: 0x64eeefb623f0>
-#> <environment: 0x64eee37e1da8>
+#> <bytecode: 0x6350f2835338>
+#> <environment: 0x6350e6980b08>
 #> attr(,"label")
 #> [1] "no failing items; alpha >= 0.8; own_scale >= 0.9; careless_share <= 0.05; at least 1 items per scale; at least 10 items in all; dimensions match scales"
 ```

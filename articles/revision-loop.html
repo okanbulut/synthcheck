@@ -183,8 +183,8 @@ three items per scale:</p>
 <span><span class="co">#&gt;         return(NULL)</span></span>
 <span><span class="co">#&gt;     do.call(rbind, rows)</span></span>
 <span><span class="co">#&gt; }</span></span>
-<span><span class="co">#&gt; &lt;bytecode: 0x61ffacaa9428&gt;</span></span>
-<span><span class="co">#&gt; &lt;environment: 0x61ffaca9f6c8&gt;</span></span>
+<span><span class="co">#&gt; &lt;bytecode: 0x58c67f6036c8&gt;</span></span>
+<span><span class="co">#&gt; &lt;environment: 0x58c67f5fab28&gt;</span></span>
 <span><span class="co">#&gt; attr(,"label")</span></span>
 <span><span class="co">#&gt; [1] "no failing items; alpha &gt;= 0.8; own_scale &gt;= 0.9; careless_share &lt;= 0.05; at least 3 items per scale"</span></span></code></pre></div>
 <p>Any stat a step reports can be a target, for example the marginal
@@ -289,7 +289,7 @@ documents column by column:</p>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 1</span> run_id        Name of the run.                                               </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 2</span> round         Round whose checks prompted the edit; it takes effect in the n…</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 3</span> item          Item edited (the new name for an added item).                  </span></span>
-<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 4</span> action        reword, rekey, drop, add or keep.                              </span></span>
+<span><span class="co">#&gt; <span style="color: #BCBCBC;"> 4</span> action        reword, rekey, drop, add, replace (the item leaves and a new o…</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 5</span> old_statement Wording before the edit.                                       </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 6</span> new_statement Wording after the edit.                                        </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;"> 7</span> old_reverse   Key before the edit.                                           </span></span>
@@ -371,13 +371,14 @@ that cited flagged checks and that resolved them, relapses, wording
 drift and cost. Join it with the design to compare cells:</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/loop_outcomes.html">loop_outcomes</a></span><span class="op">(</span><span class="va">run</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 1 × 18</span></span></span>
+<span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 1 × 19</span></span></span>
 <span><span class="co">#&gt;   run_id      status rounds rounds_to_polish items_start items_end failing_start</span></span>
 <span><span class="co">#&gt;   <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>       <span style="color: #949494; font-style: italic;">&lt;chr&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>            <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>       <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>     <span style="color: #949494; font-style: italic;">&lt;int&gt;</span>         <span style="color: #949494; font-style: italic;">&lt;int&gt;</span></span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">1</span> Honesty_Hu… stall…      2               <span style="color: #BB0000;">NA</span>          20         6            20</span></span>
-<span><span class="co">#&gt; <span style="color: #949494;"># ℹ 11 more variables: failing_end &lt;int&gt;, edits &lt;int&gt;, reworded &lt;int&gt;,</span></span></span>
-<span><span class="co">#&gt; <span style="color: #949494;">#   rekeyed &lt;int&gt;, dropped &lt;int&gt;, added &lt;int&gt;, cites_flagged &lt;dbl&gt;,</span></span></span>
-<span><span class="co">#&gt; <span style="color: #949494;">#   resolved &lt;dbl&gt;, relapsed &lt;dbl&gt;, similarity &lt;dbl&gt;, cost &lt;dbl&gt;</span></span></span></code></pre></div>
+<span><span class="co">#&gt; <span style="color: #949494;"># ℹ 12 more variables: failing_end &lt;int&gt;, edits &lt;int&gt;, reworded &lt;int&gt;,</span></span></span>
+<span><span class="co">#&gt; <span style="color: #949494;">#   rekeyed &lt;int&gt;, dropped &lt;int&gt;, added &lt;int&gt;, replaced &lt;int&gt;,</span></span></span>
+<span><span class="co">#&gt; <span style="color: #949494;">#   cites_flagged &lt;dbl&gt;, resolved &lt;dbl&gt;, relapsed &lt;dbl&gt;, similarity &lt;dbl&gt;,</span></span></span>
+<span><span class="co">#&gt; <span style="color: #949494;">#   cost &lt;dbl&gt;</span></span></span></code></pre></div>
 <p>Finally, give the final items of a few runs to a small sample of
 people and compare them with <code><a href="../reference/authenticity_benchmark.html">authenticity_benchmark()</a></code> and
 <code><a href="../reference/synthetic_pretest.html">synthetic_pretest()</a></code> on the real answers. That is the only
