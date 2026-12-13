@@ -1,6 +1,7 @@
 # synthcheck <a href="https://www.okanbulut.com/synthcheck/"><img src="man/figures/logo.png" align="right" height="139" alt="synthcheck website" /></a>
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/synthcheck)](https://CRAN.R-project.org/package=synthcheck)
 [![R-CMD-check](https://github.com/okanbulut/synthcheck/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/okanbulut/synthcheck/actions/workflows/R-CMD-check.yaml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24173113.svg)](https://doi.org/10.5281/zenodo.24173113)
 <!-- badges: end -->
@@ -58,6 +59,14 @@ The package compares models and supports decisions about them. It does not
 show that synthetic respondents can replace a field test.
 
 ## Installation
+
+Install the released version from CRAN:
+
+```r
+install.packages("synthcheck")
+```
+
+Or the development version from GitHub:
 
 ```r
 # install.packages("remotes")

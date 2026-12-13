@@ -1,5 +1,8 @@
 # synthcheck (development version)
 
+* synthcheck is on CRAN: `install.packages("synthcheck")`. The README has a
+  CRAN badge and both install lines, and the app's About tab gives the CRAN line.
+
 * `sc_model()` can call Google Gemini models through ellmer
   (`provider = "google"`, key in `GOOGLE_API_KEY` or `GEMINI_API_KEY`). The
   default is `gemini-4-hydrogen`, and `sc_prices` has its price and that of
