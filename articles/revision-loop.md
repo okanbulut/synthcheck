@@ -105,8 +105,8 @@ loop_criterion()
 #>         return(NULL)
 #>     do.call(rbind, rows)
 #> }
-#> <bytecode: 0x58c67f6036c8>
-#> <environment: 0x58c67f5fab28>
+#> <bytecode: 0x62a2c1e38670>
+#> <environment: 0x62a2c1e3ebf0>
 #> attr(,"label")
 #> [1] "no failing items; alpha >= 0.8; own_scale >= 0.9; careless_share <= 0.05; at least 3 items per scale"
 ```

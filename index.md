@@ -61,6 +61,15 @@ not show that synthetic respondents can replace a field test.
 
 ## Installation
 
+Install the released version from CRAN:
+
+``` r
+
+install.packages("synthcheck")
+```
+
+Or the development version from GitHub:
+
 ``` r
 
 # install.packages("remotes")

@@ -2,6 +2,10 @@
 
 ## synthcheck (development version)
 
+- synthcheck is on CRAN: `install.packages("synthcheck")`. The README
+  has a CRAN badge and both install lines, and the app’s About tab gives
+  the CRAN line.
+
 - [`sc_model()`](https://www.okanbulut.com/synthcheck/reference/sc_model.md)
   can call Google Gemini models through ellmer (`provider = "google"`,
   key in `GOOGLE_API_KEY` or `GEMINI_API_KEY`). The default is
@@ -114,6 +118,8 @@
   the same formats as the synthetic data.
 
 ## synthcheck 0.3.0
+
+CRAN release: 2026-12-12
 
 - New
   [`persona_fidelity()`](https://www.okanbulut.com/synthcheck/reference/persona_fidelity.md)
