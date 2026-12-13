@@ -197,7 +197,7 @@ sc_app_hosted_card <- function() {
         li(shiny::strong("No key? "), "The mock provider gives random answers at no cost, so you can try",
            "every step.")),
       shiny::p(class = "small text-muted mb-0",
-               shiny::code("remotes::install_github(\"okanbulut/synthcheck\")"), "installs the package.")))
+               shiny::code("install.packages(\"synthcheck\")"), "installs the package from CRAN.")))
 }
 
 # the guided tour, one step per main control (cicerone switches the tabs).
