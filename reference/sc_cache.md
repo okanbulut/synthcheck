@@ -69,7 +69,7 @@ and delete it with
 sc_cache()
 #> Response cache in /home/runner/.cache/R/synthcheck: reuses saved answers and saves new ones.
 sc_cache(tempfile("cache"), mode = "refresh")
-#> Response cache in /tmp/RtmprCeIcJ/cache1d0d4dfd1762: asks the models again and replaces saved answers.
+#> Response cache in /tmp/RtmpEyt1a9/cache1d01533b97db: asks the models again and replaces saved answers.
 if (FALSE) { # \dontrun{
 # needs ANTHROPIC_API_KEY
 ins <- sc_instrument(hexaco_items[1:10, ], scale = c(1, 7))

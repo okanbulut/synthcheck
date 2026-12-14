@@ -10,6 +10,8 @@ Where synthetic respondents land and how their items relate.
   : Draw the coverage strip
 - [`blend_llms()`](https://www.okanbulut.com/synthcheck/reference/blend_llms.md)
   : Find the best blend of language models
+- [`blend_data()`](https://www.okanbulut.com/synthcheck/reference/blend_data.md)
+  : Get the blended respondents
 
 ## Behaviour
 
@@ -65,6 +67,7 @@ agreement across conditions.
 Define an instrument and personas, call language models, save the data.
 
 - [`run_synthcheck_app()`](https://www.okanbulut.com/synthcheck/reference/run_synthcheck_app.md)
+  [`synthcheck_app()`](https://www.okanbulut.com/synthcheck/reference/run_synthcheck_app.md)
   : Generate and benchmark synthetic data in a Shiny app
 - [`sc_instrument()`](https://www.okanbulut.com/synthcheck/reference/sc_instrument.md)
   : Define an instrument for synthetic respondents
@@ -123,6 +126,38 @@ are no real respondents yet.
   : Summarise cognitive interviews per item
 - [`gg_interview()`](https://www.okanbulut.com/synthcheck/reference/gg_interview.md)
   : Plot cognitive interview problems per item
+
+## The item-revision loop
+
+Write items, answer them with synthetic respondents, check and revise
+them, and log every step.
+
+- [`revision_loop()`](https://www.okanbulut.com/synthcheck/reference/revision_loop.md)
+  : Run an item-revision loop with synthetic respondents
+- [`loop_construct()`](https://www.okanbulut.com/synthcheck/reference/loop_construct.md)
+  : Describe the construct for an item-revision loop
+- [`loop_builtin_construct()`](https://www.okanbulut.com/synthcheck/reference/loop_builtin_construct.md)
+  : Ready-made constructs for the item-revision loop
+- [`loop_writer_llm()`](https://www.okanbulut.com/synthcheck/reference/loop_writer_llm.md)
+  : A language-model item writer for the item-revision loop
+- [`loop_irt()`](https://www.okanbulut.com/synthcheck/reference/loop_irt.md)
+  : IRT checks for the item-revision loop
+- [`loop_checker()`](https://www.okanbulut.com/synthcheck/reference/loop_checker.md)
+  : Data quality checks for the item-revision loop
+- [`loop_criterion()`](https://www.okanbulut.com/synthcheck/reference/loop_criterion.md)
+  : The stopping rule of the item-revision loop
+- [`loop_reviser_llm()`](https://www.okanbulut.com/synthcheck/reference/loop_reviser_llm.md)
+  : A language-model reviser for the item-revision loop
+- [`loop_reviser_drop()`](https://www.okanbulut.com/synthcheck/reference/loop_reviser_drop.md)
+  : A rules-based reviser: Drop failing items
+- [`loop_log_schema()`](https://www.okanbulut.com/synthcheck/reference/loop_log_schema.md)
+  : The log of the item-revision loop
+- [`read_loop()`](https://www.okanbulut.com/synthcheck/reference/read_loop.md)
+  : Read the log of item-revision loops
+- [`loop_outcomes()`](https://www.okanbulut.com/synthcheck/reference/loop_outcomes.md)
+  : Outcomes of item-revision loops
+- [`gg_loop()`](https://www.okanbulut.com/synthcheck/reference/gg_loop.md)
+  : Draw an item-revision loop
 
 ## Data
 
