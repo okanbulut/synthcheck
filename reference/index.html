@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">synthcheck</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.3.0.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.3.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -26,14 +26,12 @@
     <li><a class="dropdown-item" href="../articles/generate.html">Generating synthetic respondents in R</a></li>
     <li><a class="dropdown-item" href="../articles/instruments.html">Short instruments with known item problems</a></li>
     <li><a class="dropdown-item" href="../articles/cognitive-interviews.html">Cognitive interviews with language models</a></li>
-    <li><a class="dropdown-item" href="../articles/revision-loop.html">Revising items in a loop: Write, answer, check, revise</a></li>
   </ul></li>
 <li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-the-app" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">The app</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-the-app"><li><a class="dropdown-item" href="../articles/app-tour.html">A tour of the synthcheck app</a></li>
     <li><a class="dropdown-item" href="../articles/app-demo.html">App demos: Four ways to use the app</a></li>
     <li><a class="dropdown-item" href="../articles/api-keys.html">Getting an API key for OpenAI or Claude</a></li>
-    <li><a class="dropdown-item" href="../articles/hosting.html">Hosting the app on Posit Connect Cloud</a></li>
   </ul></li>
 <li class="active nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
 <li class="nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
@@ -80,13 +78,6 @@
 
         </dt>
         <dd>Find the best blend of language models</dd>
-
-        <dt>
-
-          <code><a href="blend_data.html">blend_data()</a></code>
-
-        </dt>
-        <dd>Get the blended respondents</dd>
       </dl></div><div class="section level2">
       <h2 id="behaviour">Behaviour<a class="anchor" aria-label="anchor" href="#behaviour"></a></h2>
 
@@ -240,7 +231,7 @@
 
       <dl><dt>
 
-          <code><a href="run_synthcheck_app.html">run_synthcheck_app()</a></code> <code><a href="run_synthcheck_app.html">synthcheck_app()</a></code>
+          <code><a href="run_synthcheck_app.html">run_synthcheck_app()</a></code>
 
         </dt>
         <dd>Generate and benchmark synthetic data in a Shiny app</dd>
@@ -409,106 +400,6 @@
 
         </dt>
         <dd>Plot cognitive interview problems per item</dd>
-      </dl></div><div class="section level2">
-      <h2 id="the-item-revision-loop">The item-revision loop<a class="anchor" aria-label="anchor" href="#the-item-revision-loop"></a></h2>
-
-      <div class="section-desc"><p>Write items, answer them with synthetic respondents, check and revise them, and log every step.</p></div>
-
-      <dl></dl></div><div class="section level2">
-
-
-
-
-      <dl><dt>
-
-          <code><a href="revision_loop.html">revision_loop()</a></code>
-
-        </dt>
-        <dd>Run an item-revision loop with synthetic respondents</dd>
-
-        <dt>
-
-          <code><a href="loop_construct.html">loop_construct()</a></code>
-
-        </dt>
-        <dd>Describe the construct for an item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_builtin_construct.html">loop_builtin_construct()</a></code>
-
-        </dt>
-        <dd>Ready-made constructs for the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_writer_llm.html">loop_writer_llm()</a></code>
-
-        </dt>
-        <dd>A language-model item writer for the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_irt.html">loop_irt()</a></code>
-
-        </dt>
-        <dd>IRT checks for the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_checker.html">loop_checker()</a></code>
-
-        </dt>
-        <dd>Data quality checks for the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_criterion.html">loop_criterion()</a></code>
-
-        </dt>
-        <dd>The stopping rule of the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_reviser_llm.html">loop_reviser_llm()</a></code>
-
-        </dt>
-        <dd>A language-model reviser for the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="loop_reviser_drop.html">loop_reviser_drop()</a></code>
-
-        </dt>
-        <dd>A rules-based reviser: Drop failing items</dd>
-
-        <dt>
-
-          <code><a href="loop_log_schema.html">loop_log_schema()</a></code>
-
-        </dt>
-        <dd>The log of the item-revision loop</dd>
-
-        <dt>
-
-          <code><a href="read_loop.html">read_loop()</a></code>
-
-        </dt>
-        <dd>Read the log of item-revision loops</dd>
-
-        <dt>
-
-          <code><a href="loop_outcomes.html">loop_outcomes()</a></code>
-
-        </dt>
-        <dd>Outcomes of item-revision loops</dd>
-
-        <dt>
-
-          <code><a href="gg_loop.html">gg_loop()</a></code>
-
-        </dt>
-        <dd>Draw an item-revision loop</dd>
       </dl></div><div class="section level2">
       <h2 id="data">Data<a class="anchor" aria-label="anchor" href="#data"></a></h2>
 
